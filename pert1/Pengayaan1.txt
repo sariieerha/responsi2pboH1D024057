@@ -7,3 +7,40 @@ Apa yang terjadi jika kita mencoba mengubah nilai suatu konstanta setelah objek 
 Bagaimana cara mendefinisikan konstanta dalam bahasa Java?
 
 Jawaban
+1. Perbedaan fungsi (function) dan prosedur (procedure) dalam OOP
+   - Fungsi (function) adalah method yang mengembalikan nilai menggunakan return. Biasanya digunakan untuk melakukan perhitungan atau menghasilkan data.
+   - Prosedur (procedure) adalah method yang tidak mengembalikan nilai, biasanya hanya menjalankan aksi tertentu seperti menampilkan output.
+    Contoh:
+
+    double hitungBMI() {   // fungsi
+        return 20.5;
+    }
+
+    void tampilInfo() {    // prosedur
+        System.out.println("Data ditampilkan");
+    }
+
+2. Konstanta penting digunakan karena nilainya tidak boleh berubah.
+   Keuntungannya:
+   - Mencegah kesalahan perubahan nilai penting
+   - Membuat program lebih aman dan terkontrol
+   - Menunjukkan bahwa nilai tersebut adalah standar tetap
+
+   Contoh di program: faktorAktivitas = 1.2 adalah standar medis sehingga tidak boleh diubah.
+
+3. Jika kita mencoba mengubah konstanta, maka program akan error saat dikompilasi.
+
+   Contoh:
+   final double faktorAktivitas = 1.2;
+   faktorAktivitas = 1.5; // ERROR
+
+   Error yang muncul:
+   cannot assign a value to final variable faktorAktivitas
+   Ini terjadi karena Java melarang perubahan nilai pada variabel bertipe final.
+
+4. Konstanta di Java didefinisikan menggunakan kata kunci final.
+
+   Contoh:
+   final double faktorAktivitas = 1.2;
+
+   Biasanya nama konstanta ditulis dengan huruf kapital semua agar mudah dikenali.

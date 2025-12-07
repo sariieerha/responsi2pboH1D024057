@@ -8,3 +8,27 @@ Setelah menyelesaikan kode, jawab pertanyaan berikut:
 5. Mengapa kita perlu menggunakan Inheritance? Apa keuntungan utamanya dibandingkan membuat dua class yang terpisah sama sekali (misal class Karyawan dan class Manajer dibuat terpisah tanpa hubungan)?
 
 Jawaban:
+1. extends digunakan untuk mewarisi sifat (variabel dan method) dari class lain.
+
+2. Overloading: Terjadi dalam satu class. Nama method sama, tapi parameter berbeda.
+   Overriding: Terjadi antara parent dan child class. Method child menimpa method parent dengan isi yang berbeda
+
+3. super digunakan untuk memanggil Constructor milik parent dan Method milik parent
+
+   Contoh:
+   super(nama, gajiPokok); // Agar data parent diinisialisasi dengan benar.
+
+4. Jika nama dan gajiPokok dibuat private, maka Class Manajer tidak bisa mengakses langsung variabel tersebut.
+
+   Solusinya menggunakan getter method di parent class:
+
+   public String getNama() { return nama; }
+   public double getGajiPokok() { return gajiPokok; }
+
+5. Keuntungannya:
+   - Mengurangi duplikasi kode
+   - Struktur program lebih rapi
+   - Memudahkan pengembangan
+   - Membuat relasi antar class lebih jelas
+
+   Jika tanpa inheritance, maka kode lebih panjang dan sulit dirawat.

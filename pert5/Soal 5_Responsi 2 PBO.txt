@@ -41,7 +41,7 @@ Method unik:
 3. Subclass mesinTraktor (extends defaultMesin)
 Atribut tambahan:
    * kapasitasTarik (double)
-Override: 
+Override:
    * tampilInfo()
    * nilaiPerforma():
 performa = (tenagaHP x 0.9) + (kapasitasTarik x 10)
@@ -55,7 +55,7 @@ Method unik:
 4. Subclass mesinTraktorListrik (extends mesinTraktor)
 Atribut tambahan:
    * kapasitasBaterai (kWh)
-Override: 
+Override:
    * tampilInfo()
    * nilaiPerforma():
 performa = (tenagaHP x 1.1) + (kapasitasBaterai x 5)
@@ -77,7 +77,7 @@ Method unik:
    * HP = 520
    * Kapasitas Tarik = 5.0
    3. mesinTraktorListrik
-   * Nama = “EcoTrac Z900”, 
+   * Nama = “EcoTrac Z900”,
    * HP = 300
    * kapasitasTarik = 4.2
    * kapasitasBaterai = 70
@@ -86,7 +86,7 @@ Method unik:
    * HP = 250
    * Tipe = "Sport"
    5. mesinTraktorListrik
-   * Nama = “Volta FarmX”, 
+   * Nama = “Volta FarmX”,
    * HP = 200
    * kapasitasTarik = 3.5
    * kapasitasBaterai = 80
